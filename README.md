@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ananya Penchala! 👋
 
-<!--
-**penchalaananya-collab/penchalaananya-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm currently improving my programming and problem-solving skills and preparing for software engineering placements.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+- Python
+- Data Structures and Algorithms
+- Problem Solving
+
+## 📚 Currently Learning
+- Data Structures and Algorithms
+- Web Development
+- Software Development
+
+## 🚀 Projects
+- Smart Doubles AI – Occlusion-Resistant Tracking and Pose Estimation for Pickleball Doubles
+
+## 🔗 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/ananya-penchala-789370326/
+- LeetCode: https://leetcode.com/u/Ananya_penchala/
+- GitHub: https://github.com/penchalaananya-collab
+-
